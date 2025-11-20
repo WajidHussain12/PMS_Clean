@@ -1,0 +1,3 @@
+C:\Users\_SYED\Desktop\Clean Architecture Skeleton\PMS\PMSApi\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\_SYED\Desktop\Clean Architecture Skeleton\PMS\PMSApi\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\_SYED\Desktop\Clean Architecture Skeleton\PMS\PMSApi\obj\Debug\net8.0\staticwebassets.build.json

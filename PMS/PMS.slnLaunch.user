@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "PMS",
+    "Projects": [
+      {
+        "Path": "PMSApi\\PMSApi.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "PMSWeb\\PMSWeb.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

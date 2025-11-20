@@ -1,0 +1,17 @@
+C:\Users\_SYED\Desktop\Clean Architecture Skeleton\PMS\Infrastructure\bin\Debug\net8.0\Infrastructure.deps.json
+C:\Users\_SYED\Desktop\Clean Architecture Skeleton\PMS\Infrastructure\bin\Debug\net8.0\Infrastructure.dll
+C:\Users\_SYED\Desktop\Clean Architecture Skeleton\PMS\Infrastructure\bin\Debug\net8.0\Infrastructure.pdb
+C:\Users\_SYED\Desktop\Clean Architecture Skeleton\PMS\Infrastructure\bin\Debug\net8.0\Application.dll
+C:\Users\_SYED\Desktop\Clean Architecture Skeleton\PMS\Infrastructure\bin\Debug\net8.0\Domain.dll
+C:\Users\_SYED\Desktop\Clean Architecture Skeleton\PMS\Infrastructure\bin\Debug\net8.0\Application.pdb
+C:\Users\_SYED\Desktop\Clean Architecture Skeleton\PMS\Infrastructure\bin\Debug\net8.0\Domain.pdb
+C:\Users\_SYED\Desktop\Clean Architecture Skeleton\PMS\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.AssemblyReference.cache
+C:\Users\_SYED\Desktop\Clean Architecture Skeleton\PMS\Infrastructure\obj\Debug\net8.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\_SYED\Desktop\Clean Architecture Skeleton\PMS\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfoInputs.cache
+C:\Users\_SYED\Desktop\Clean Architecture Skeleton\PMS\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfo.cs
+C:\Users\_SYED\Desktop\Clean Architecture Skeleton\PMS\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\_SYED\Desktop\Clean Architecture Skeleton\PMS\Infrastructure\obj\Debug\net8.0\Infrastr.15EFFBFE.Up2Date
+C:\Users\_SYED\Desktop\Clean Architecture Skeleton\PMS\Infrastructure\obj\Debug\net8.0\Infrastructure.dll
+C:\Users\_SYED\Desktop\Clean Architecture Skeleton\PMS\Infrastructure\obj\Debug\net8.0\refint\Infrastructure.dll
+C:\Users\_SYED\Desktop\Clean Architecture Skeleton\PMS\Infrastructure\obj\Debug\net8.0\Infrastructure.pdb
+C:\Users\_SYED\Desktop\Clean Architecture Skeleton\PMS\Infrastructure\obj\Debug\net8.0\ref\Infrastructure.dll
